@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NightLift | Reports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <nav class="nav page-nav">
+      <a class="brand" href="/">
+        <span class="brand-mark">✦</span>
+        <span>NightLift</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/report">Report</a>
+        <a href="/login-details">Customer login</a>
+      </div>
+    </nav>
+
+    <main style="padding-top: 8px;">
+      <div class="panel">
+        <div class="section-heading">
+          <p class="eyebrow">NightLift reports</p>
+          <h2>Daily, weekly, and monthly ride performance</h2>
+        </div>
+        <div class="report-grid">
+          <div class="report-card">
+            <h3>Today</h3>
+            <div class="report-number" id="day-count">0</div>
+            <p>rides booked today</p>
+          </div>
+          <div class="report-card">
+            <h3>This week</h3>
+            <div class="report-number" id="week-count">0</div>
+            <p>rides booked in the last 7 days</p>
+          </div>
+          <div class="report-card">
+            <h3>This month</h3>
+            <div class="report-number" id="month-count">0</div>
+            <p>rides booked in the last 30 days</p>
+          </div>
+        </div>
+        <div class="panel alt-panel" style="margin-top: 18px;">
+          <h3>Ride summary</h3>
+          <div id="report-status" class="status-box">Loading NightLift report data…</div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <a href="/">Home</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/report">Report</a>
+      <a href="/login-details">Profile</a>
+    </nav>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

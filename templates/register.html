@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NightLift | Customer Registration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <nav class="nav page-nav">
+      <a class="brand" href="/">
+        <span class="brand-mark">✦</span>
+        <span>NightLift</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/login-details">Customer login</a>
+      </div>
+    </nav>
+
+    <div class="page-shell">
+      <div class="page-card">
+        <h1>Join NightLift</h1>
+        <p>Create a verified account with secure phone verification and emergency support features.</p>
+        <form id="register-form" class="ride-form">
+          <label>Full name<input id="register-full-name" type="text" placeholder="Aisha Khan" required /></label>
+          <label>Phone number<input id="register-phone" type="tel" placeholder="9876543210" required /></label>
+          <label>Password<input id="register-password" type="password" placeholder="••••••••" required /></label>
+          <label>Aadhaar / Driving licence<input id="register-id" type="text" maxlength="12" placeholder="123456789012" /></label>
+          <button type="submit" class="btn btn-primary full">Register account</button>
+        </form>
+        <div id="register-status" class="status-box">Secure registration will connect your account to NightLift instantly.</div>
+        <div class="map-card" style="margin-top: 18px; height: 220px;">
+          <iframe title="NightLift registration area map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Tech%20Hub%20Metro%20Bengaluru&z=13&output=embed"></iframe>
+        </div>
+        <a class="btn btn-secondary full" href="/">Back to home</a>
+      </div>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <a href="/">Home</a>
+      <a href="/register">Join</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/login-details">Profile</a>
+    </nav>
+  </body>
+</html>

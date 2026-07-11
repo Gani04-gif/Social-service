@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NightLift | App Information</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <nav class="nav page-nav">
+      <a class="brand" href="/">
+        <span class="brand-mark">✦</span>
+        <span>NightLift</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/login-details">Customer login</a>
+      </div>
+    </nav>
+
+    <div class="page-shell">
+      <div class="page-card">
+        <h1>About NightLift</h1>
+        <p>NightLift is a safe, affordable, and reliable ride-sharing platform for people traveling after dark.</p>
+        <ul class="check-list">
+          <li>Phone verification and OTP-based identity checks</li>
+          <li>Live GPS tracking and ride sharing</li>
+          <li>Emergency SOS and trusted contact alerts</li>
+          <li>Secure payments and ride history for safety</li>
+        </ul>
+        <div class="map-card" style="margin-top: 18px; height: 220px;">
+          <iframe title="NightLift safety map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Rosewood%20Lane%20Bengaluru&z=13&output=embed"></iframe>
+        </div>
+        <a class="btn btn-primary full" href="/">Back to home</a>
+      </div>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <a href="/">Home</a>
+      <a href="/info">Info</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/login-details">Profile</a>
+    </nav>
+  </body>
+</html>

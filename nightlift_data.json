@@ -1,0 +1,448 @@
+{
+  "users": [
+    {
+      "id": "demo-driver",
+      "full_name": "Arjun Rao",
+      "phone": "9999999999",
+      "password": "nightlift",
+      "role": "driver",
+      "verified": true,
+      "created_at": "2026-07-11T06:55:16.929782"
+    },
+    {
+      "id": "user-2",
+      "full_name": "Aisha Khan",
+      "phone": "9876543210",
+      "password": "strongpass",
+      "role": "passenger",
+      "verified": true,
+      "created_at": "2026-07-11T06:55:16.974514"
+    }
+  ],
+  "rides": [
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Tech Hub Metro",
+      "destination": "Rosewood Lane",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "eta_minutes": 6,
+      "fare": 42,
+      "created_at": "2026-07-11T06:55:16.929782"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T06:55:16.976538"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T06:56:12.345979+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T06:56:31.726885+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:00:41.812618+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:03:09.564933+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:03:56.069383+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:10:24.712093+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:16:37.209559+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:22:20.103126+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:24:35.047824+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:31:54.039653+00:00"
+    },
+    {
+      "ride_id": "NL-2048",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "status": "accepted",
+      "driver_name": "Arjun Rao",
+      "driver_vehicle": "Activa 6G",
+      "driver_rating": 4.9,
+      "eta_minutes": 6,
+      "otp": "4821",
+      "fare": 42,
+      "created_at": "2026-07-11T07:35:51.342864+00:00"
+    }
+  ],
+  "notifications": [],
+  "otp_store": {},
+  "ride_requests": [
+    {
+      "id": "REQ-1001",
+      "passenger_name": "Aisha Khan",
+      "pickup": "Tech Hub Metro",
+      "destination": "Rosewood Lane",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Nearby"
+    },
+    {
+      "id": "REQ-1001",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1002",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1003",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1004",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1005",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1006",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1007",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1008",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1009",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1010",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    },
+    {
+      "id": "REQ-1011",
+      "passenger_name": "You",
+      "pickup": "Metro",
+      "destination": "Campus",
+      "fare": 42,
+      "distance": "2.1 km",
+      "eta": "6 min",
+      "rating": 4.9,
+      "vehicle": "Activa 6G",
+      "type": "Shared bike",
+      "status": "Accepted"
+    }
+  ],
+  "customer_login_details": [
+    {
+      "id": "customer-2",
+      "full_name": "Rohan Verma",
+      "phone": "8888888888",
+      "email": "rohan@example.com",
+      "password": "securepass",
+      "city": "Bengaluru",
+      "emergency_contact": "9999999999",
+      "created_at": "2026-07-11T07:35:51.325331+00:00"
+    }
+  ],
+  "ride_chats": [
+    {
+      "ride_id": "NL-2048",
+      "driver_name": "Arjun Rao",
+      "messages": [
+        {
+          "sender": "driver",
+          "text": "Hi! I am on my way. Please keep your phone reachable."
+        },
+        {
+          "sender": "customer",
+          "text": "Perfect. I will be ready at the pickup point."
+        }
+      ]
+    },
+    {
+      "ride_id": "NL-2048",
+      "driver_name": "Arjun Rao",
+      "messages": [
+        {
+          "sender": "driver",
+          "text": "Hi! I am on my way. Please keep your phone reachable."
+        },
+        {
+          "sender": "customer",
+          "text": "Perfect. I will be ready at the pickup point."
+        }
+      ]
+    },
+    {
+      "ride_id": "NL-2048",
+      "driver_name": "Arjun Rao",
+      "messages": [
+        {
+          "sender": "driver",
+          "text": "Hi! I am on my way. Please keep your phone reachable."
+        },
+        {
+          "sender": "customer",
+          "text": "Perfect. I will be ready at the pickup point."
+        }
+      ]
+    },
+    {
+      "ride_id": "NL-2048",
+      "driver_name": "Arjun Rao",
+      "messages": [
+        {
+          "sender": "driver",
+          "text": "Hi! I am on my way. Please keep your phone reachable."
+        },
+        {
+          "sender": "customer",
+          "text": "Perfect. I will be ready at the pickup point."
+        }
+      ]
+    },
+    {
+      "ride_id": "NL-2048",
+      "driver_name": "Arjun Rao",
+      "messages": [
+        {
+          "sender": "driver",
+          "text": "Hi! I am on my way. Please keep your phone reachable."
+        },
+        {
+          "sender": "customer",
+          "text": "Perfect. I will be ready at the pickup point."
+        }
+      ]
+    },
+    {
+      "ride_id": "NL-2048",
+      "driver_name": "Arjun Rao",
+      "messages": [
+        {
+          "sender": "driver",
+          "text": "Hi! I am on my way. Please keep your phone reachable."
+        },
+        {
+          "sender": "customer",
+          "text": "Perfect. I will be ready at the pickup point."
+        }
+      ]
+    }
+  ]
+}

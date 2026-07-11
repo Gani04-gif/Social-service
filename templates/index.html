@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NightLift | Safe Night Rides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="hero">
+      <nav class="nav">
+        <a class="brand" href="/">
+          <span class="brand-mark">✦</span>
+          <span>NightLift</span>
+        </a>
+        <button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links" id="nav-links">
+          <a href="#features">Features</a>
+          <a href="#safety">Safety</a>
+          <a href="#ride">Book Ride</a>
+          <a href="/register">Register</a>
+          <a href="/login-details">Customer login</a>
+          <a href="/dashboard">Dashboard</a>
+          <a href="/info">App Info</a>
+        </div>
+      </nav>
+
+      <div class="auth-card">
+        <div class="auth-toggle">
+          <button type="button" class="auth-tab active" data-mode="login">Login</button>
+          <button type="button" class="auth-tab" data-mode="signup">Signup</button>
+        </div>
+        <form id="auth-form" class="ride-form auth-form">
+          <label>
+            Full name
+            <input id="full-name" type="text" placeholder="Aisha Khan" />
+          </label>
+          <label>
+            Phone number
+            <input id="auth-phone" type="tel" placeholder="9876543210" required />
+          </label>
+          <label>
+            Password
+            <input id="auth-password" type="password" placeholder="••••••••" required />
+          </label>
+          <label>
+            Aadhaar / Driving licence
+            <input id="auth-id" type="text" maxlength="12" placeholder="123456789012" />
+          </label>
+          <div class="form-actions">
+            <button type="button" id="send-auth-otp" class="btn btn-secondary">Send OTP</button>
+            <button type="submit" class="btn btn-primary">Continue</button>
+          </div>
+          <label>
+            OTP
+            <input id="auth-otp" type="text" maxlength="4" placeholder="4821" />
+          </label>
+        </form>
+        <div id="auth-status" class="status-box">Create an account or sign in to unlock NightLift rides.</div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Low-cost shared night rides</p>
+          <h1>Ride home safely when buses stop and the city feels distant.</h1>
+          <p class="hero-text">NightLift matches verified riders and drivers for dependable, affordable trips after dark with live tracking, emergency safeguards, and cashless payments.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ride">Request a ride</a>
+            <a class="btn btn-secondary" href="#features">Explore features</a>
+          </div>
+          <div class="stat-row">
+            <div><strong>4.9/5</strong><span>Average rating</span></div>
+            <div><strong>24/7</strong><span>Night support</span></div>
+            <div><strong>300+</strong><span>Verified drivers</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="card-top">
+            <p>Live ride preview</p>
+            <span class="pill">Safe + Shared</span>
+          </div>
+          <div class="map-card">
+            <iframe id="map-iframe" title="NightLift route map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Tech%20Hub%20Metro%20Rosewood%20Lane&z=13&output=embed"></iframe>
+            <div class="driver-badge"><strong>Arjun</strong><span>2.1 km away • Activa</span></div>
+          </div>
+          <div class="ride-summary">
+            <div><span>Pickup</span><strong>Tech Hub Metro</strong></div>
+            <div><span>Drop</span><strong>Rosewood Lane</strong></div>
+            <div><span>Fare</span><strong>₹42</strong></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="panel ai-panel">
+          <div class="section-heading small">
+            <p class="eyebrow">AI support assistant</p>
+            <h2>Ask NightLift anything before your ride.</h2>
+          </div>
+          <div class="ai-shell">
+            <div class="ai-chat-box" id="ai-chat-box">
+              <div class="chat-bubble driver"><strong>NightLift AI</strong><span>Hi! I can help with fares, OTP, safety, and live tracking.</span></div>
+            </div>
+            <form id="ai-support-form" class="ride-form ai-form">
+              <label>Ask for help<input id="ai-query" type="text" placeholder="How do I verify my ride?" /></label>
+              <button type="submit" class="btn btn-primary">Ask AI</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Why riders choose NightLift</p>
+          <h2>Designed for affordability, safety, and peace of mind.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><h3>Nearby matching</h3><p>Find shared rides that already travel in your direction.</p></article>
+          <article class="feature-card"><h3>Verified users</h3><p>Phone, OTP, and ID checks give both sides confidence.</p></article>
+          <article class="feature-card"><h3>Live tracking</h3><p>Share your route in real time with trusted contacts.</p></article>
+          <article class="feature-card"><h3>Emergency SOS</h3><p>One tap can notify contacts and trigger support.</p></article>
+        </div>
+      </section>
+
+      <section id="safety" class="section split-section">
+        <div>
+          <p class="eyebrow">Safety-first experience</p>
+          <h2>Every ride includes protection layers from start to finish.</h2>
+          <ul class="check-list">
+            <li>OTP verification before the ride begins</li>
+            <li>Share live location with family and friends</li>
+            <li>Block and report users instantly</li>
+            <li>Secure payment options such as UPI and cards</li>
+          </ul>
+        </div>
+        <div class="info-panel">
+          <h3>Ride safety score</h3>
+          <div class="score-ring">96%</div>
+          <p>Verified drivers, live GPS tracking, and clear ride history keep each trip secure.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Customer security controls</p>
+          <h2>Secure login and ride protection for every night trip.</h2>
+        </div>
+        <div class="safety-dashboard">
+          <div class="panel">
+            <form id="customer-form" class="ride-form">
+              <label>Phone number<input id="phone-number" type="tel" placeholder="9876543210" required /></label>
+              <label>Aadhaar number<input id="aadhaar-number" type="text" maxlength="12" placeholder="123456789012" /></label>
+              <div class="form-actions">
+                <button type="button" id="send-otp-btn" class="btn btn-secondary">Send OTP</button>
+                <button type="button" id="verify-customer-btn" class="btn btn-primary">Verify account</button>
+              </div>
+              <label>Enter OTP<input id="customer-otp" type="text" maxlength="4" placeholder="4821" /></label>
+            </form>
+            <div class="action-grid">
+              <button type="button" id="tracking-btn" class="btn btn-secondary action-btn">Enable live trip tracking</button>
+              <button type="button" id="sos-btn" class="btn btn-danger action-btn">Emergency SOS</button>
+              <button type="button" id="report-btn" class="btn btn-secondary action-btn">Block & report user</button>
+              <button type="button" id="history-btn" class="btn btn-secondary action-btn">View ride history</button>
+            </div>
+            <div id="customer-status" class="status-box">Complete verification to activate all safety controls.</div>
+          </div>
+          <div class="panel alt-panel">
+            <div class="trip-card">
+              <div><span>Verification</span><strong id="verification-state">Pending</strong></div>
+              <div><span>Trip tracking</span><strong id="tracking-state">Off</strong></div>
+              <div><span>Emergency SOS</span><strong id="sos-state">Standby</strong></div>
+              <div><span>Security history</span><strong id="history-state">0 rides logged</strong></div>
+            </div>
+            <div id="history-list" class="history-list">
+              <div class="history-item"><strong>No recent rides yet</strong><span>Complete a verified trip to see secure ride history here.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ride" class="section app-shell">
+        <div class="panel">
+          <div class="section-heading small">
+            <p class="eyebrow">Book your ride</p>
+            <h2>Start a safe night trip in seconds.</h2>
+          </div>
+          <form id="ride-form" class="ride-form">
+            <label>Pickup<input id="pickup" type="text" value="Tech Hub Metro" required /></label>
+            <label>Destination<input id="destination" type="text" value="Rosewood Lane" required /></label>
+            <label>Ride type<select id="ride-type"><option>Shared bike</option><option>Shared car</option><option>Women-only ride</option></select></label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Request ride</button>
+              <button type="button" id="estimate-btn" class="btn btn-secondary">Estimate fare</button>
+            </div>
+          </form>
+          <div id="status" class="status-box">Choose your pickup and destination to get started.</div>
+        </div>
+        <div class="panel alt-panel">
+          <div class="section-heading small">
+            <p class="eyebrow">Trip control</p>
+            <h2>Verify your ride and stay in control.</h2>
+          </div>
+          <div class="trip-card">
+            <div><span>Driver</span><strong id="driver-name">Arjun</strong></div>
+            <div><span>Fare</span><strong id="fare-value">₹42</strong></div>
+            <div><span>ETA</span><strong id="eta-value">6 min</strong></div>
+          </div>
+          <label>Enter OTP<input id="otp-input" type="text" maxlength="4" placeholder="4821" /></label>
+          <button id="verify-btn" class="btn btn-primary full">Verify ride</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>NightLift © 2026 • Affordable, safe, and smart night transportation.</p>
+    </footer>
+
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <a href="/">Home</a>
+      <a href="#ride">Ride</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/login-details">Profile</a>
+    </nav>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

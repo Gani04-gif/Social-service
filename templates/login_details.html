@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NightLift | Customer Login Details</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="page-card">
+        <h1>Customer login details</h1>
+        <p>Enter your ride-hailing style account profile so NightLift can personalize your rides and safety settings.</p>
+        <form id="customer-login-form" class="ride-form">
+          <label>Full name<input id="customer-full-name" type="text" placeholder="Rohan Verma" required /></label>
+          <label>Phone number<input id="customer-phone" type="tel" placeholder="8888888888" required /></label>
+          <label>Email address<input id="customer-email" type="email" placeholder="rohan@example.com" /></label>
+          <label>Password<input id="customer-password" type="password" placeholder="••••••••" required /></label>
+          <label>City<input id="customer-city" type="text" placeholder="Bengaluru" /></label>
+          <label>Emergency contact<input id="customer-emergency" type="tel" placeholder="9999999999" /></label>
+          <button type="submit" class="btn btn-primary full">Save account details</button>
+        </form>
+        <div id="customer-login-status" class="status-box">Your customer profile will be saved securely for future rides.</div>
+        <a class="btn btn-secondary full" href="/">Back to home</a>
+      </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

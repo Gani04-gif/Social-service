@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NightLift | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <nav class="nav page-nav">
+      <a class="brand" href="/">
+        <span class="brand-mark">✦</span>
+        <span>NightLift</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="#ride">Ride</a>
+        <a href="/login-details">Customer login</a>
+      </div>
+    </nav>
+    <main style="padding-top: 24px;">
+      <div class="panel">
+        <div class="section-heading">
+          <p class="eyebrow">NightLift dashboard</p>
+          <h2>Passenger control center</h2>
+        </div>
+        <div class="safety-dashboard">
+          <div class="panel alt-panel">
+            <h3>Ride snapshot</h3>
+            <div class="trip-card">
+              <div><span>Wallet</span><strong>₹148.75</strong></div>
+              <div><span>Next pickup</span><strong>Tech Hub Metro</strong></div>
+              <div><span>Estimated arrival</span><strong>6 min</strong></div>
+            </div>
+            <div class="ride-summary">
+              <div><span>Ride history</span><strong>2 trips</strong></div>
+              <div><span>Safety mode</span><strong>On</strong></div>
+              <div><span>Emergency</span><strong>Ready</strong></div>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Live status</h3>
+            <ul class="check-list">
+              <li>Driver Arjun Rao accepted your ride</li>
+              <li>GPS tracking is active and secure</li>
+              <li>Emergency contact can follow the trip</li>
+              <li>Wallet top-up and UPI are available instantly</li>
+            </ul>
+            <a class="btn btn-primary full" href="/">Return home</a>
+          </div>
+        </div>
+        <div class="panel" style="margin-top: 18px;">
+          <div class="section-heading small">
+            <p class="eyebrow">Nearby ride requests</p>
+            <h3>Verified matches around you</h3>
+          </div>
+          <div class="map-card" style="margin-bottom: 14px; height: 220px;">
+            <iframe title="NightLift live route map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Tech%20Hub%20Metro%20Rosewood%20Lane&z=13&output=embed"></iframe>
+          </div>
+          <div id="nearby-rides-list" class="history-list"></div>
+        </div>
+        <div class="panel" style="margin-top: 18px;">
+          <div class="section-heading small">
+            <p class="eyebrow">AI assistant</p>
+            <h3>Get instant help for your ride</h3>
+          </div>
+          <div class="ai-shell">
+            <div class="ai-chat-box" id="dashboard-ai-chat-box">
+              <div class="chat-bubble driver"><strong>NightLift AI</strong><span>Need help with fares, safety, or your trip? Ask me anything.</span></div>
+            </div>
+            <form id="dashboard-ai-form" class="ride-form ai-form">
+              <label>Ask support<input id="dashboard-ai-query" type="text" placeholder="How do I share my live location?" /></label>
+              <button type="submit" class="btn btn-primary">Ask AI</button>
+            </form>
+          </div>
+        </div>
+        <div class="panel" style="margin-top: 18px;">
+          <div class="section-heading small">
+            <p class="eyebrow">Ride chat</p>
+            <h3>Talk to your rider or driver</h3>
+          </div>
+          <div id="chat-messages" class="history-list"></div>
+          <form id="chat-form" class="ride-form" style="margin-top: 12px;">
+            <label>Message<input id="chat-message" type="text" placeholder="Tell them you are ready or need help" /></label>
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <a href="/">Home</a>
+      <a href="/#ride">Ride</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/login-details">Profile</a>
+    </nav>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
